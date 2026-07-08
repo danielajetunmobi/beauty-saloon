@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Saloon </title>
+    <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" >
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="index.js"></script>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">Beauty Parlour</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonial">Testimonials</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!--hero section guys-->
+    <section class="hero" id="home">
+        <div class="hero-content scroll-reveal">
+            <h1 class="hero-title">Transform Your Beauty Experience</h1>
+            <p class="hero-text">Discover luxury Beauty treatments crafted by expert in our state of the art studio</p>
+            <a href="#" class="btn">
+                <i class="fas fa-calendar-alt"></i>
+                Book Appointment
+            </a>
+        </div>
+        <div class="hero-image scroll-reveal">
+            <img src="image/5.jpg"  alt="">
+        </div>
+    </section>
+    <!--service section guys-->
+    <section class="service" id="service">
+        <div class="container">
+            <h2 class="scroll-reveal">Our Services</h2>
+            <div class="service-grid">
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Luxury Spa</h3>
+                    <p>premuim facial and body treatments using organic products</p>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Hair styling</h3>
+                    <p>Expert coloring, cutting, and styling experience</p>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Nail ART</h3>
+                    <p>creating nail designs with premuim products</p>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--testimonials section-->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="scroll-reveal">Client stories</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card scroll-reveal">
+                    <img src="image/4.jpg" alt="client" class="client-photo">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        
+                    </div>
+                    <p>the best experience i'ever had! truly transformative result</p>
+                    <h4>sarah johnson</h4>
+                </div>
+                <div class="testimonial-card scroll-reveal">
+                    <img src="image/2.jpg" alt="client" class="client-photo">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>Outstanding service and attention to detail.Highly recommend</p>
+                    <h4>Ema Davis</h4>
+                </div>
+                <div class="testimonial-card scroll-reveal">
+                    <img src="image/3.jpg" alt="client" class="client-photo">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>my go-to place luxury treatments Always exceptional</p>
+                    <h4>Olivia Wilson</h4>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!--booking section-->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="booking-content scroll-reveal">
+                <h3>Book Your Session</h3>
+                <p class="section-subtitle">fill the form below to serve your beauty experience</p>
+                
+                <form class="booking-form">
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <input type="text" id="name" required>
+                            <label for="name">Full Name</label>
+                            <i class="fas fa-user"></i>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email Address</label>
+                            <i class="fas fa-envelope"></i>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="tel" id="phone" required>
+                            <label for="email">phone Number</label>
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="input-group">
+                            <select  id="service" required>
+                                <option value="">select services</option>
+                                <option value="">Hair style</option>
+                                <option value="">Facial Therapy</option>
+                            </select>
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <div class="input-group">
+                            <input type="date" id="date" required>
+                            <label for="date">preferred Date</label>
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="input-group">
+                            <input type="time" id="time" required>
+                            <label for="time">preferred Time</label>
+                            <i class="fas fa-clock"></i>
+                        </div>
+                    </div>
+                        <div class="input-group" fullwidth>
+                            <textarea  id=""message rows="4" placeholder="special request..."></textarea>
+                        </div>
+                        <button type="submit" class="btn">
+                            <i class="fas fa-paper-plane"></i>
+                            Book Now
+                        </button>
+                </form>
+            </div>
+        </div>
+
+    </section>
+    <!--Add this footer section before closing body tag-->
+    <footer>
+        <div class="container">
+            <div class="footer-content scroll-reveal">
+                <div class="footer-col">
+                    <h3>Glamora</h3>
+                    <p>Where beauty meets perfection. Experience luxury treatments from expert professional in serene environment</p>
+                    <div class="socials-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#service">services</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact info</h3>
+                    <p><i class="fas fa-map-marer-alt"></i>123 Beauty  Street,glam city</p>
+                    <p><i class="fas fa-phone"></i>+2348101599079</p>
+                    <p><i class="fas fa-envelope"></i>hello@glamore.com</p>
+                    <p><i class="fas fa-clock"></i>mon-sat :9AM - 8PM</p>
+                </div>
+            </div>
+            <div class="copyright scroll-reveal">
+                <p>&copy; 2026 Glamore All rights reserved. by Daniel</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
